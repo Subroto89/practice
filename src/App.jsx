@@ -1,4 +1,5 @@
 import Hero from "./components/Hero"
+import MyGf from "./components/MyGf"
 
 
 function App() {
@@ -7,6 +8,7 @@ function App() {
   return (
     <>
       <Hero/>
+      <MyGf/>
     </>
   )
 }
